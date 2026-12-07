@@ -26,7 +26,7 @@ streamlit run app.py
 
 ## Запуск на Kaggle
 
-Імпортуйте ноутбук у Kaggle й додайте в Notebook Input набір **Fashion MNIST** від **Zalando Research**. Ноутбук знаходить CSV у `/kaggle/input` і зберігає результати в `/kaggle/working/artifacts`. За наявності прискорювача використовує CUDA.
+[Відкрити ноутбук Fashion-MNIST DL на Kaggle](https://www.kaggle.com/code/stepanzanyk/fashion-mnist-dl). Для власного запуску імпортуйте ноутбук у Kaggle й додайте в Notebook Input набір **Fashion MNIST** від **Zalando Research**. Ноутбук знаходить CSV у `/kaggle/input` і зберігає результати в `/kaggle/working/artifacts`. За наявності прискорювача використовує CUDA.
 
 ## Розподіл роботи
 
@@ -53,6 +53,7 @@ streamlit run app.py
 CNN класифікувала правильно на 5,34 відсоткового пункту більше тестових зображень. Розподіл помилок за класами показано в ноутбуці.
 
 - [GitHub Projects](https://github.com/users/ZanykStepan/projects/1/views/1)
+- [Архів проєкту на Google Drive](https://drive.google.com/drive/u/1/search?q=Fashion-MNIST-DL-artifacts.zip)
 - [Ваги, метрики, матриця помилок і виконаний ноутбук](https://github.com/ZanykStepan/fashion-mnist-dl/releases/tag/v0.1.0)
 
 Щоб запустити Streamlit без повторного навчання, завантажте `fashion_cnn.pt` із релізу до теки `artifacts/`. Файл `example-boot.png` містить тестовий приклад для перевірки прототипу.
