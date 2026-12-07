@@ -26,7 +26,7 @@ streamlit run app.py
 
 ## Запуск на Kaggle
 
-[Відкрити ноутбук Fashion-MNIST DL на Kaggle](https://www.kaggle.com/code/stepanzanyk/fashion-mnist-dl). Для власного запуску імпортуйте ноутбук у Kaggle й додайте в Notebook Input набір **Fashion MNIST** від **Zalando Research**. Ноутбук знаходить CSV у `/kaggle/input` і зберігає результати в `/kaggle/working/artifacts`. За наявності прискорювача використовує CUDA.
+[Відкрити ноутбук Fashion-MNIST DL на Kaggle](https://www.kaggle.com/code/stepanzanyk/fashion-mnist-dl?scriptVersionId=379166118). Для власного запуску імпортуйте ноутбук у Kaggle й додайте в Notebook Input набір **Fashion MNIST** від **Zalando Research**. Ноутбук знаходить CSV у `/kaggle/input` і зберігає результати в `/kaggle/working/artifacts`. За наявності прискорювача використовує CUDA.
 
 ## Розподіл роботи
 
